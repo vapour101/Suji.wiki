@@ -1,4 +1,5 @@
-# Overview
+# The Board Class
+## Overview
 The `Board` class is the keystone of the of all the classes in the `logic` package and provides the primary
 method of tracking a game.
 
@@ -31,7 +32,7 @@ The board class doesn't contain much implementation itself, it essential acts as
 keep track of the number of captured stones.
 
 ## Related Classes
-- `Coords` - the other fundamental game logic class.
+- [`Coords`](Coords) - the other fundamental game logic class.
 - `ChainSet` - much of `Board`'s work is delegated to this class.
 - `BoardController` - the primary consumer of the `Board` class.
 - `BoardScorer` - wraps around a `Board` object and calculates its score,
