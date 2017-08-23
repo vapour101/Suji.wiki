@@ -33,6 +33,6 @@ keep track of the number of captured stones.
 
 ## Related Classes
 - [`Coords`](Coords) - the other fundamental game logic class.
-- `ChainSet` - much of `Board`'s work is delegated to this class.
+- [`ChainSet`](ChainSet) - much of `Board`'s work is delegated to this class.
 - `BoardController` - the primary consumer of the `Board` class.
 - `BoardScorer` - wraps around a `Board` object and calculates its score,
