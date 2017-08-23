@@ -24,3 +24,8 @@ legal and false otherwise.
 Both of these methods take no arguments and return the number of stones captured _by their respectively player_. i.e.
 if `getBlackCaptures()` returns 3 then that means that **black** has captured 3 white stones. It does **not** mean
 that three black stones have been captured.
+
+## Architecture
+The board class doesn't contain much implementation itself, it essential acts as a thin wrapper around a pair of
+`ChainSet` objects and delegates most of its method calls to them. The only other addition is a pair of `int`s to
+keep track of the number of captured stones.
