@@ -34,3 +34,6 @@ A standard utility method, return a `String` of the form `(x, y)`
 
 ## Architecture
 Coords is just a thin wrapper around a `javafx.util.Pair<Integer, Integer>` object with bounds checking.
+
+## Related Classes
+All of them? The `Coords` class is the most used in the application and shows up almost everywhere.
