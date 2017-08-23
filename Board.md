@@ -1,4 +1,4 @@
-# The Board Class
+# The `Board` Class
 ## Overview
 The `Board` class is the keystone of the of all the classes in the `logic` package and provides the primary
 method of tracking a game.
