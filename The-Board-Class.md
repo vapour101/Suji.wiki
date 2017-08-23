@@ -29,3 +29,9 @@ that three black stones have been captured.
 The board class doesn't contain much implementation itself, it essential acts as a thin wrapper around a pair of
 `ChainSet` objects and delegates most of its method calls to them. The only other addition is a pair of `int`s to
 keep track of the number of captured stones.
+
+## Related Classes
+- `Coords` - the other fundamental game logic class.
+- `ChainSet` - much of `Board`'s work is delegated to this class.
+- `BoardController` - the primary consumer of the `Board` class.
+- `BoardScorer` - wraps around a `Board` object and calculates its score,
