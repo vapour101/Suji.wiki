@@ -22,3 +22,5 @@ true if the given move would capture one or more chains in the current `ChainSet
 This method is closely related to the above, but rather than representing a hypothetical move, it represents an actual
 move. The method removes any `Chain`s captured by the given move and returns the number of stones that were captured.
 
+## Architecture
+`ChainSet` mainly acts as a wrapper around a `Set` of `Chain`s, with a number of methods implementing the game logic.
