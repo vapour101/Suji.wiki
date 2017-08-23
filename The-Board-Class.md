@@ -12,4 +12,15 @@ methods take no arguments and return a `Set` of `Coords` representing every ston
 
 ### `playBlackStone()` and `playWhiteStone()`
 The other pair of methods necessary to make the `board` class functional. These methods accept a single argument
-of type `Coords` and play a stone at that point on the board, capturing any other stones as necessary.
+of type `Coords` and play a stone at that point on the board, capturing any other stones as necessary. Caution
+should be taken as these methods will throw `IllegalArgumentException` if the given move is illegal, so one should
+always call the follow pair of methods first.
+
+### `isLegalBlackMove()` and `isLegalWhiteMove()`
+As their names' suggest, these methods accept one argument of type `Coords` and return true if the given move is
+legal and false otherwise.
+
+### `getBlackCaptures()` and `getWhiteCaptures()`
+Both of these methods take no arguments and return the number of stones captured _by their respectively player_. i.e.
+if `getBlackCaptures()` returns 3 then that means that **black** has captured 3 white stones. It does **not** mean
+that three black stones have been captured.
