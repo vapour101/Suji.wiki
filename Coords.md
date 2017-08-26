@@ -23,8 +23,8 @@ These are simple getter methods and do exactly what it says on the box. Note tha
 the Coords class is very lightweight and it is assumed that you can just create a new `Coords` object as necessary.
 
 ### `getNeighbours()`
-This method accepts no arguments and returns a `Set` of `Coords` containing all the adjacent `Coords` object to the
-current one, provided they are within bounds.
+This method accepts no arguments and returns a `Collection` of `Coords` containing all the adjacent `Coords` object
+to the current one, provided they are within bounds.
 
 ### `hashCode()` and `equals()`
 Arguably one the more important aspects of the `Coords` class is the implementation of these two standard methods
