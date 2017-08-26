@@ -9,8 +9,8 @@ a total of 8 public methods, these are outlined below in order of importance:
 
 ### `getStones()`
 The most important method in the `board` class when it comes to drawing the board to a display, this method takes
-one argument of type `StoneColour` and returns a `Set` of `Coords` representing every stone of that colour on the
-board.
+one argument of type `StoneColour` and returns a `Collection` of `Coords` representing every stone of that colour
+on the board.
 
 ### `playStone()`
 The other method necessary to make the `board` class functional. This method accepts a two arguments of type `Coords`
