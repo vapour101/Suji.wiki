@@ -7,8 +7,9 @@ the same colour and provides the bulk of the game logic regarding capturing.
 As `ChainSet` is intended to be used mostly by others within the `logic` package, its interface is mostly
 package-private. The more important methods are listed below.
 ### `getStones()` and `contains()`
-Both of these methods are fairly straight-forward, `getStones()` returns a `Set` containing all stones in all the
-`Chain`s in the `ChainSet` and `contains()` returns true if the given `Coords` matches a stone in the `ChainSet`
+Both of these methods are fairly straight-forward, `getStones()` returns a `Collection` containing all stones in
+all the `Chain`s in the `ChainSet` and `contains()` returns true if the given `Coords` matches a stone in the
+`ChainSet`
 
 ### `chainIsCaptured()`
 This method deserves mentioning for being the worst named method in the entire application as I have not yet been able
@@ -23,4 +24,5 @@ This method is closely related to the above, but rather than representing a hypo
 move. The method removes any `Chain`s captured by the given move and returns the number of stones that were captured.
 
 ## Architecture
-`ChainSet` mainly acts as a wrapper around a `Set` of `Chain`s, with a number of methods implementing the game logic.
+`ChainSet` mainly acts as a wrapper around a `HashSet` of `Chain`s, with a number of methods implementing the
+game logic.
