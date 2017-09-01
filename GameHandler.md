@@ -18,3 +18,10 @@ This method takes no arguments and returns a `Board` object representing the cur
 ### `final getStones()`
 This method takes one argument - `StoneColour` - and returns a `Collection` of all the stones of that colour on
 the Board.
+
+## Architecture
+The `GameHandler` class is an abstract class, meant to be a common interface for managing games with various different
+implementation details.
+
+## Related Classes
+- `LocalGameHandler` implementation of `GameHandler`
