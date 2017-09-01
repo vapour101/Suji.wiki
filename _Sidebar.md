@@ -1,9 +1,12 @@
 # Architecture
 - [Software Architecture and Design](Software-Architecture-and-Design)
 # Packages
-- Logic
+- logic
   - [Board](Board)
   - [ChainSet](ChainSet)
   - [GameHandler](GameHandler)
-- Util
+- util
   - [Coords](Coords)
+- ui
+  - controller
+    - BoardController
