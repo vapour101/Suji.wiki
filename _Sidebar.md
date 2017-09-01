@@ -4,5 +4,6 @@
 - Logic
   - [Board](Board)
   - [ChainSet](ChainSet)
+  - [GameHandler](GameHandler)
 - Util
   - [Coords](Coords)
