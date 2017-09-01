@@ -9,4 +9,4 @@
   - [Coords](Coords)
 - ui
   - controller
-    - BoardController
+    - [BoardController](BoardController)
