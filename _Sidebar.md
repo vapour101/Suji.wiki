@@ -10,3 +10,5 @@
 - ui
   - controller
     - [BoardController](BoardController)
+  - drawer
+    - [BoardDrawer](BoardDrawer)
