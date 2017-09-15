@@ -25,3 +25,6 @@ implementation details.
 
 ## Related Classes
 - `LocalGameHandler` implementation of `GameHandler`
+
+## Class Diagram
+![](http://www.plantuml.com/plantuml/svg/TL9DQmCX4BtxApmQIaBF8HJQGDFI5089zEpgD9Mupg9ke1_vxtNTPEEkcpciuvltt9cdxg1CnIqlgT3SkKVlhIfg3wy2pLRz0BqdH1aFzfCBeDlLyyRYKKcmz9VG47lm0VomAb3OP4wx3JcbmYVaLkRI23Uoc4HKkJNikNx78x3c4ue5eWPkOhdI_3kj7L79hX6F1XoBon8rrZOGGg91U8LciKIqqZtqEziAj30oL0Et4yMiBrhn4dOMHdINIgEyvBdsXHkfEraLZ6VfBBMHo0R3xMfhDc7uSrFN6IF1WN_3KZ69TQ4xNqPx9YIznKii_cQpPasw8trhRlCoDsxm-e_WUbv69Ab7mmxNABWU-prDOehjcf59VEOPVhw9wLVOAi6hEGt6jT0X-3gdhR4HkHkAMU1EoEaV)
