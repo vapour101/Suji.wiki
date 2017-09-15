@@ -5,7 +5,7 @@
   - board
     - [BoardProvider](BoardProvider)
     - [Board](Board)
-    - [Chain](Chain)
+    - Chain
     - [ChainSet](ChainSet)
   - gamehandler
     - [GameHandler](GameHandler)
