@@ -45,9 +45,9 @@
   - dialog
     -LocalGameDialog
   - drawer
-    - GameDrawer
+    - [GameDrawer](GameDrawer)
     - GameScoreDrawer
-    - [BoardDrawer](BoardDrawer)
+    - BoardDrawer
     - StoneDrawer
     - SimpleStoneDrawer
     - SimpleBoardDrawer
