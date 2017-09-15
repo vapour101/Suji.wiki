@@ -1,27 +1,31 @@
-# The `GameHandler` class
+# The `GameHandler` interface
 ## Overview
-The `GameHandler` class is the primary abstraction used to communicate with the `logic` classes.
+The `GameHandler` interface is the primary abstraction used to communicate with the `logic` classes.
 
-## Public Methods
-`GameHandler` defines three abstract methods and one concrete method.
+## Extended Interfaces
+`GameHandler` extends the following interfaces:
+- `SGFProvider`
+- `GameTreeProvider`
+- `BoardProvider`
+- `ScoreProvider` 
 
-### `abstract isLegalMove()`
-This method takes two arguments of type `Coords` and `StoneColour`, it returns true if a move by the player given by the StoneColour at the given point is a legal move and returns false otherwise.
+## Methods
+`GameHandler` defines four new methods in addition to those it inherits.
 
-### `abstract playStone()`
-Once again, this method takes our favourite two arguments - `Coords` and `StoneColour` - and plays a move at that point by that player. The method is not guaranteed to implement error checking, so an illegal move may throw an exception at
-an unspecified point in the future.
+### `pass()`
+This method takes no arguments. It should be called when the current player passes his turn.
 
-### `abstract getBoard()`
-This method takes no arguments and returns a `Board` object representing the current state of the game.
+### `undo()`
+This method takes no arguments. It should be called to undo the last played move.
 
-### `final getStones()`
-This method takes one argument - `StoneColour` - and returns a `Collection` of all the stones of that colour on
-the Board.
+### `getTurnPlayer()`
+This method takes no arguments and returns `StoneColour` representing which player has the next move.
+
+### `setKomi()`
+This method takes one argument a `double` representing the komi for the game.
 
 ## Architecture
-The `GameHandler` class is an abstract class, meant to be a common interface for managing games with various different
-implementation details.
+The `GameHandler` class is an interface common to all classes that manage a complete game of Go from start to finish.
 
 ## Related Classes
 - `LocalGameHandler` implementation of `GameHandler`
