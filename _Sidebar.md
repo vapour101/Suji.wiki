@@ -2,9 +2,14 @@
 - [Software Architecture and Design](Software-Architecture-and-Design)
 # Packages
 - logic
-  - [Board](Board)
-  - [ChainSet](ChainSet)
-  - [GameHandler](GameHandler)
+  - board
+    - [BoardProvider](BoardProvider)
+    - [Board](Board)
+    - [Chain](Chain)
+    - [ChainSet](ChainSet)
+  - gamehandler
+    - [GameHandler](GameHandler)
+    - [LocalGameHandler](LocalGameHandler)
 - util
   - [Coords](Coords)
 - ui
