@@ -9,7 +9,7 @@
     - [ChainSet](ChainSet)
   - gamehandler
     - [GameHandler](GameHandler)
-    - [LocalGameHandler](LocalGameHandler)
+    - LocalGameHandler
 - util
   - [Coords](Coords)
 - ui
