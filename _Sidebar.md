@@ -1,6 +1,13 @@
 # Architecture
 - [Software Architecture and Design](Software-Architecture-and-Design)
-# Packages
+# Classes
+- event
+  - decorators
+    - GameHandlerEventDecorator
+    - ScorerEventDecorator
+  - EventBus
+  - GameEvent
+  - ScoreEvent
 - logic
   - board
     - [BoardProvider](BoardProvider)
@@ -10,10 +17,49 @@
   - gamehandler
     - [GameHandler](GameHandler)
     - LocalGameHandler
-- util
-  - [Coords](Coords)
+    - GameHandlerDecorator
+  - gametree
+    - GameTree
+    - GameTreeProvider
+    - SimpleGameTree
+    - ComplexGameTree
+    - TreeNode
+  - score
+    - Scorer
+    - ScoreProvider
+    - BoardScorer
+    - ScorerDecorator
+- sgf
+  - SGFWriter
+  - SGFProvider
+  - SimpleSGFWriter
 - ui
   - controller
     - [BoardController](BoardController)
+    - ScorePaneController
+    - GameMenuController
+    - NewLocalGameController
+    - LocalGameController
+    - ReviewPanelController
+    - SelfBuildingController
+  - dialog
+    -LocalGameDialog
   - drawer
+    - GameDrawer
+    - GameScoreDrawer
     - [BoardDrawer](BoardDrawer)
+    - StoneDrawer
+    - SimpleStoneDrawer
+    - SimpleBoardDrawer
+    - TexturedStoneDrawer
+    - TexturedBoardDrawer
+  - Main
+- util
+  - [Coords](Coords)
+  - Move
+  - DrawCoords
+  - DimensionHelper
+  - CoordProjector
+  - StoneColour
+  - HandicapHelper
+  - KomiSpinnerFactory
