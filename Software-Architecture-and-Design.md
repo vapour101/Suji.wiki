@@ -10,5 +10,6 @@ the views in the `ui.drawer` package and the controllers in the `ui.controller` 
 
 # Dependency View
 
-The below diagram shows the dependencies between some of the most important classes in application.
+The below diagram shows the dependencies between some of the most important classes in the application.
+
 ![](http://www.plantuml.com/plantuml/svg/RP112i8m44NtSufS83SGiQrOzmgk1pE8q4vWZ7fzRLgJIUhslxpXvpStuc1QZ-8wpq7yC9104zCUHpeYkvnqo2zyABmNV2Tw2fxB9Dujaaaw2z5FkNh9Vd-uo3sKDa1LpjXjqMo5ltpf-G-frZ0_CnjhY-ugrX_8PZoaZGff2sgekskKMeDwaOouMGsMzLPnsh4cyw8xOlSSFm00)
