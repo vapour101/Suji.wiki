@@ -1,6 +1,6 @@
-# The `BoardDrawer` Class
+# The `GameDrawer` Class
 ## Overview
-`BoardDrawer` manages a JavaFX `Canvas` and can draw a visual representation of the game state to it.
+`GameDrawer` manages a JavaFX `Canvas` and can draw a visual representation of the game state to it.
 
 ## Public Methods
 ### `draw()`
