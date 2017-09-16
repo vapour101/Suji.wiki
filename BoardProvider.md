@@ -4,10 +4,10 @@
 
 # The BoardProvider interface
 ## Overview
-The BoardProvider interface is an abstraction usable by any class that holds a reference to a `Board` object.
+The BoardProvider interface is an abstraction usable by any class that holds a reference to a Board object.
 
 ## Methods
-NoardProvider defines four methods.
+BoardProvider defines four methods.
 
 ### `getBoard()`
 This method takes no arguments and returns a reference to the underlying Board object.
