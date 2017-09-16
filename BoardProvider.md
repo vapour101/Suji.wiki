@@ -1,6 +1,6 @@
->1. <a href="#overview">Overview</a>
->1. <a href="#methods">Methods</a>
->1. <a href="#related-classes">Related Classes</a>
+1. <a href="#overview">Overview</a>
+1. <a href="#methods">Methods</a>
+1. <a href="#related-classes">Related Classes</a>
 
 # The `BoardProvider` interface
 ## Overview
@@ -22,4 +22,4 @@ This is a convenience method, it's action should be equivalent to `getBoard().pl
 This is another convenience method, it's result should be equivalent to `getBoard().getStones()`
 
 ## Related Classes
-- [`GameHandler`](GameHandler) extends `BoardProvider`
+- [[`GameHandler`]] extends `BoardProvider`
