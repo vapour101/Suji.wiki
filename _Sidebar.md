@@ -5,7 +5,7 @@
   - decorators
     - GameHandlerEventDecorator
     - ScorerEventDecorator
-  - EventBus
+  - [[EventBus]]
   - GameEvent
   - ScoreEvent
 - logic
@@ -16,21 +16,21 @@
     - [[ChainSet]]
   - gamehandler
     - [[GameHandler]]
-    - LocalGameHandler
+    - [[LocalGameHandler]]
     - GameHandlerDecorator
   - gametree
-    - GameTree
+    - [[GameTree]]
     - GameTreeProvider
     - SimpleGameTree
     - ComplexGameTree
     - TreeNode
   - score
-    - Scorer
+    - [[Scorer]]
     - ScoreProvider
-    - BoardScorer
+    - [[BoardScorer]]
     - ScorerDecorator
 - sgf
-  - SGFWriter
+  - [[SGFWriter]]
   - SGFProvider
   - SimpleSGFWriter
 - ui
@@ -56,10 +56,10 @@
   - Main
 - util
   - [[Coords]]
-  - Move
-  - DrawCoords
-  - DimensionHelper
-  - CoordProjector
+  - [[DrawCoords]]
   - StoneColour
+  - Move
+  - [[CoordProjector]]
   - HandicapHelper
+  - DimensionHelper
   - KomiSpinnerFactory
