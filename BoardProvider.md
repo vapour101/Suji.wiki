@@ -22,7 +22,6 @@ This is a convenience method, it's action should be equivalent to `getBoard().pl
 ### `getStones()`
 This is another convenience method, it's result should be equivalent to `getBoard().getStones()`
 
-<a name="architecture" />
 ## Architecture
 The `BoardProvider` class is an interface common to all classes that manage a `Board` object.
 
