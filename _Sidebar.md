@@ -1,0 +1,65 @@
+# Architecture
+- [[Software Architecture and Design]]
+# Classes
+- event
+  - decorators
+    - GameHandlerEventDecorator
+    - ScorerEventDecorator
+  - EventBus
+  - GameEvent
+  - ScoreEvent
+- logic
+  - board
+    - [[BoardProvider]]
+    - [[Board]]
+    - Chain
+    - [[ChainSet]]
+  - gamehandler
+    - [[GameHandler]]
+    - LocalGameHandler
+    - GameHandlerDecorator
+  - gametree
+    - GameTree
+    - GameTreeProvider
+    - SimpleGameTree
+    - ComplexGameTree
+    - TreeNode
+  - score
+    - Scorer
+    - ScoreProvider
+    - BoardScorer
+    - ScorerDecorator
+- sgf
+  - SGFWriter
+  - SGFProvider
+  - SimpleSGFWriter
+- ui
+  - controller
+    - [[BoardController]]
+    - ScorePaneController
+    - GameMenuController
+    - NewLocalGameController
+    - LocalGameController
+    - ReviewPanelController
+    - SelfBuildingController
+  - dialog
+    -LocalGameDialog
+  - drawer
+    - [[GameDrawer]]
+    - GameScoreDrawer
+    - BoardDrawer
+    - StoneDrawer
+    - SimpleStoneDrawer
+    - SimpleBoardDrawer
+    - TexturedStoneDrawer
+    - TexturedBoardDrawer
+  - Main
+- util
+  - [[Coords]]
+  - Move
+  - DrawCoords
+  - DimensionHelper
+  - CoordProjector
+  - StoneColour
+  - HandicapHelper
+  - KomiSpinnerFactory
