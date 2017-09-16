@@ -1,3 +1,8 @@
+1. <a href="#overview">Overview</a>
+1. <a href="#methods">Methods</a>
+1. <a href="#architecture">Architecture</a>
+1. <a href="#related-classes">Related Classes</a>
+
 # The `BoardProvider` interface
 ## Overview
 The `BoardProvider` interface is an abstraction usable by any class that holds a reference to a `Board` object.
