@@ -1,6 +1,5 @@
 >1. <a href="#overview">Overview</a>
 >1. <a href="#methods">Methods</a>
->1. <a href="#architecture">Architecture</a>
 >1. <a href="#related-classes">Related Classes</a>
 
 # The `BoardProvider` interface
@@ -21,9 +20,6 @@ This is a convenience method, it's action should be equivalent to `getBoard().pl
 
 ### `getStones()`
 This is another convenience method, it's result should be equivalent to `getBoard().getStones()`
-
-## Architecture
-The `BoardProvider` class is an interface common to all classes that manage a `Board` object.
 
 ## Related Classes
 - [`GameHandler`](GameHandler) extends `BoardProvider`
