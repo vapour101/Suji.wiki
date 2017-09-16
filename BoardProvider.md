@@ -22,4 +22,4 @@ This is a convenience method, it's action should be equivalent to `getBoard().pl
 This is another convenience method, it's result should be equivalent to `getBoard().getStones()`
 
 ## Related Classes
-- [[`GameHandler`]] extends `BoardProvider`
+- [[GameHandler]] extends `BoardProvider`
