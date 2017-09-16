@@ -7,7 +7,7 @@
 *** GameHandlerEventDecorator
 *** ScorerEventDecorator
 
-** EventBus
+** [[EventBus]]
 ** GameEvent
 ** ScoreEvent
 
@@ -20,24 +20,24 @@
 
 ** gamehandler
 *** [[GameHandler]]
-*** LocalGameHandler
+*** [[LocalGameHandler]]
 *** GameHandlerDecorator
 
 ** gametree
-*** GameTree
+*** [[GameTree]]
 *** GameTreeProvider
 *** SimpleGameTree
 *** ComplexGameTree
 *** TreeNode
 
 ** score
-*** Scorer
+*** [[Scorer]]
 *** ScoreProvider
-*** BoardScorer
+*** [[BoardScorer]]
 *** ScorerDecorator
 
 * sgf
-** SGFWriter
+** [[SGFWriter]]
 ** SGFProvider
 ** SimpleSGFWriter
 
@@ -47,7 +47,7 @@
 *** ScorePaneController
 *** GameMenuController
 *** NewLocalGameController
-*** LocalGameController
+*** [[LocalGameController]]
 *** ReviewPanelController
 *** SelfBuildingController
 
@@ -56,9 +56,9 @@
 
 ** drawer
 *** [[GameDrawer]]
-*** GameScoreDrawer
-*** BoardDrawer
-*** StoneDrawer
+*** [[GameScoreDrawer]]
+*** [[BoardDrawer]]
+*** [[StoneDrawer]]
 *** SimpleStoneDrawer
 *** SimpleBoardDrawer
 *** TexturedStoneDrawer
@@ -68,10 +68,10 @@
 
 * util
 ** [[Coords]]
-** Move
-** DrawCoords
-** DimensionHelper
-** CoordProjector
+** [[DrawCoords]]
 ** StoneColour
+** Move
+** [[CoordProjector]]
 ** HandicapHelper
+** DimensionHelper
 ** KomiSpinnerFactory
