@@ -32,6 +32,10 @@ The board class doesn't contain much implementation itself, it essential acts as
 `ChainSet` objects and delegates most of its method calls to them. The only other addition is an array of `int`s to
 keep track of the number of captured stones.
 
+## Class Diagram
+
+![](diagrams/class/Board.png)
+
 ## Related Classes
 - [`Coords`](Coords) - the other fundamental game logic class.
 - [`ChainSet`](ChainSet) - much of `Board`'s work is delegated to this class.
