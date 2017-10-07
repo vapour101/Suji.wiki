@@ -12,7 +12,7 @@ of general-purpose methods to manipulate them.
 These two `static` factory methods provide the only way to instantiate a `Coords` object. There are two forms
 available:
 1. the first accepts two `int`s in the range `1-19`
-2. the second accepts a `String` of the form `Cxx` where `C` is a case-insensitive letter from `A-T` **excluding**
+2. the second accepts a `String` of the form `[a-hj-tA-HJ-T](1?[1-9]|10)` where `C` is a case-insensitive letter from `A-T` **excluding**
 `I` and `xx` is any number in the range `1-19` without any leading zeroes.
 
 Both forms build the corresponding `Coords` object and return it, also both forms will throw an
