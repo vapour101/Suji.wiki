@@ -8,8 +8,6 @@ There are three main types of components in the Suji application:
 Clearly, the above three classes fall quite nicely into a Model-View-Controller architecture, as such the application has adopted the MVC pattern as it's primary architecture. Currently, the models are contained in the `logic` package,
 the views in the `ui.drawer` package and the controllers in the `ui.controller` package.
 
-# Dependency View
+# Component Diagram
 
-The below diagram shows the dependencies between some of the most important classes in the application.
-
-![](http://www.plantuml.com/plantuml/svg/RP112i8m44NtSufS83SGiQrOzmgk1pE8q4vWZ7fzRLgJIUhslxpXvpStuc1QZ-8wpq7yC9104zCUHpeYkvnqo2zyABmNV2Tw2fxB9Dujaaaw2z5FkNh9Vd-uo3sKDa1LpjXjqMo5ltpf-G-frZ0_CnjhY-ugrX_8PZoaZGff2sgekskKMeDwaOouMGsMzLPnsh4cyw8xOlSSFm00)
+![](http://www.plantuml.com/plantuml/svg/TP4zRiGW48LxJZ5ovOOBf8sopbQ9vDqgIe7iWI3PO07UtTm-_DeuKJeUysRUnp3eUT4AbOEFlZl1EpCMpISm2rRmf8XK3Wrd0q8JF1sRyM8Gc-mg-hUlTqOgKLn94RAD1RekzD1VbOmKNuwsTUEmavxaXD1_MuTpHEMsphxWmm7tbXWT3eHm2tJKTqNtYV04asPZCeIwnscZyXNBRfXRgzn02gzCZLFUaV0NMTS4qNTMo-gQuegALFxCqzORs92Cdi6lyEYFVF_CIliwq3iTHnmUS0tBFHVG-8HLrkJPKCXNBrFQAii2zpkomMIugbI5ldKzF6kbS71IgnYgnU77WYFkxENcEsoJBMcKFvJexUvFSgdy0000)
