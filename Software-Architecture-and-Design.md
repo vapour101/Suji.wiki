@@ -14,4 +14,4 @@ the views in the `ui.drawer` package and the controllers in the `ui.controller` 
 
 # Deployment Diagram
 
-![](../diagrams/DeploymentDiagram.png)
+![](diagrams/DeploymentDiagram.png)
