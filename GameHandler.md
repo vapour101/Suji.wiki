@@ -3,7 +3,7 @@
 1. <a href="#overview">Overview</a>
 1. <a href="#extended-interfaces">Extended Interfaces</a>
 1. <a href="#methods">Methods</a>
-1. <a href="#architecture">Architecture</a>
+1. <a href="#class-architecture">Class Architecture</a>
 1. <a href="#related-classes">Related Classes</a>
 1. <a href="#class-diagram">Class Diagram</a>
 
@@ -33,7 +33,7 @@ This method takes no arguments and returns StoneColour representing which player
 ### `setKomi()`
 This method takes one argument a double representing the komi for the game.
 
-## Architecture
+## Class Architecture
 The GameHandler class is an interface common to all classes that manage a complete game of Go from start to finish.
 
 ## Related Classes
