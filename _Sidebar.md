@@ -2,12 +2,14 @@
 - [[Software Architecture and Design]]
 # Classes
 - event
-  - decorators
-    - GameHandlerEventDecorator
-    - ScorerEventDecorator
-  - [[EventBus]]
+  - EventPublisher
+  - EventHelper
+  - SujiEvent
   - GameEvent
+  - HoverEvent
   - ScoreEvent
+  - GameDrawerEventWrapper
+  - ScoreDrawerEventWrapper
 - logic
   - board
     - [[BoardProvider]]
@@ -16,10 +18,10 @@
     - [[ChainSet]]
   - gamehandler
     - [[GameHandler]]
-    - [[LocalGameHandler]]
-    - GameHandlerDecorator
+    - [[LocalGame]]
   - gametree
     - [[GameTree]]
+    - GameTreeBuilder
     - GameTreeProvider
     - SimpleGameTree
     - ComplexGameTree
@@ -28,38 +30,64 @@
     - [[Scorer]]
     - ScoreProvider
     - [[BoardScorer]]
+    - EventScorer
     - ScorerDecorator
+- ogs
+  - Connection
+  - Gamedata
+  - GameList
+  - Movedata
+  - OGSReference
+  - Playerdata
+  - SpectatorGameHandler
 - sgf
-  - [[SGFWriter]]
   - SGFProvider
+  - [[SGFWriter]]
   - SimpleSGFWriter
+  - SGFReader
+  - SGFVisitor
+  - SGFErrorListener
 - ui
   - controller
+    - sidebar
+      - GameMenuController
+      - PlayerPaneController
+      - ReviewPaneController
+      - ScorePaneController
+    - strategy
+      - BoardStrategy
+      - GamePlay
+      - Scoring
     - [[BoardController]]
-    - ScorePaneController
-    - GameMenuController
-    - NewLocalGameController
+    - DockNodeController
+    - GameListController
     - LocalGameController
-    - ReviewPanelController
+    - NewLocalGameController
+    - OGSPlayer
     - SelfBuildingController
-  - dialog
-    -LocalGameDialog
   - drawer
+    - Drawer
+    - DrawerDecorator
     - [[GameDrawer]]
-    - GameScoreDrawer
+    - ScoreDrawer
     - BoardDrawer
     - StoneDrawer
     - SimpleStoneDrawer
     - SimpleBoardDrawer
     - TexturedStoneDrawer
     - TexturedBoardDrawer
+  - javafx
+    - GoTimer
   - Main
 - util
-  - [[Coords]]
-  - [[DrawCoords]]
-  - StoneColour
-  - Move
   - [[CoordProjector]]
-  - HandicapHelper
+  - [[Coords]]
   - DimensionHelper
+  - [[DrawCoords]]
+  - HandicapHelper
   - KomiSpinnerFactory
+  - LogHelper
+  - Move
+  - StoneColour
+  - WebHelper
+
