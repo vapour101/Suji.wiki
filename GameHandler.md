@@ -29,7 +29,7 @@ This method takes one argument a double representing the komi for the game.
 The GameHandler class is an interface common to all classes that manage a complete game of Go from start to finish.
 
 ## Related Classes
-- LocalGame implements GameHandler
+- [[LocalGame]] implements GameHandler
 
 ## Class Diagram
 ![](diagrams/class/GameHandler.png)
