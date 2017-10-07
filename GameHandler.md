@@ -1,9 +1,9 @@
-# The `GameHandler` interface
+# The GameHandler interface
 ## Overview
 The GameHandler interface is the primary abstraction used to communicate with the `logic` classes.
 
 ## Extended Interfaces
-`GameHandler` extends the following interfaces:
+GameHandler extends the following interfaces:
 - [[BoardProvider]]
 - EventPublisher
 - GameTreeProvider
