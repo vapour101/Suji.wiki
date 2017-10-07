@@ -37,8 +37,8 @@ keep track of the number of captured stones.
 ![](diagrams/class/Board.png)
 
 ## Related Classes
-- [`Coords`](Coords) - the other fundamental game logic class.
-- [`ChainSet`](ChainSet) - much of `Board`'s work is delegated to this class.
-- `BoardController` - the primary source of input for the `Board` class.
-- `BoardDrawer` - the primary output for the `Board` class.
-- `BoardScorer` - wraps around a `Board` object and calculates its score,
+- [[Coords]] - the other fundamental game logic class.
+- [[ChainSet]] - much of Board's work is delegated to this class.
+- [[GameHandler]] - the primary source of input for the `Board` class.
+- BoardDrawer - the primary output for the `Board` class.
+- BoardScorer - wraps around a `Board` object and calculates its score,
