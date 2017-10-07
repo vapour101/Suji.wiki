@@ -10,7 +10,7 @@ the views in the `ui.drawer` package and the controllers in the `ui.controller` 
 
 # Component Diagram
 
-![](diagrams/ComponentDiagram.svg)
+![](diagrams/ComponentDiagram.png)
 
 # Deployment Diagram
 
