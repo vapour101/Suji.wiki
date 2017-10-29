@@ -14,6 +14,12 @@
 
 ## Process View
 
+### Sequence Diagrams
+
+![](diagrams/sequence/LocalStart.png)
+
+![](diagrams/sequence/LocalMove.png)
+
 ## Physical View
 
 ### Deployment Diagram
