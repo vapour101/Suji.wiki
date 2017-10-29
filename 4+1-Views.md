@@ -1,6 +1,15 @@
 # 4 + 1 Architectural Views
 
-## Scenario Views
+## Logical View
+
+## Development View
+
+## Process View
+
+## Physical View
+
+
+## Scenarios
 
 ### Application overview
 
