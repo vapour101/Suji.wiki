@@ -2,6 +2,10 @@
 
 ## Logical View
 
+### State diagram
+
+![](diagrams/views/logical/State.png)
+
 ## Development View
 
 ## Process View
