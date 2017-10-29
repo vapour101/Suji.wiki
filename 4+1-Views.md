@@ -8,10 +8,17 @@
 
 ## Development View
 
+### Component Diagram
+
+![](diagrams/ComponentDiagram.png)
+
 ## Process View
 
 ## Physical View
 
+### Deployment Diagram
+
+![](diagrams/DeploymentDiagram.png)
 
 ## Scenarios
 
